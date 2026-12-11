@@ -1,4 +1,8 @@
-# Peek
+<p align="center">
+  <img src="docs/icon.png" width="160" alt="Peek icon">
+</p>
+
+<h1 align="center">Peek</h1>
 
 A macOS menu bar app: drag with three fingers on the trackpad to temporarily move the active window aside; lift your fingers and the window glides back to where it was. Handy to glance at what's behind it.
 
